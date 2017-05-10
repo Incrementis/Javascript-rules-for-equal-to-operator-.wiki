@@ -1,3 +1,3 @@
-# Welcome to the Javascript-Rules-for-equal-to-operator- wiki!
+# Welcome to the Javascript-rules-for-equal-to-operator- wiki!
 
 STILL IN WORK!
