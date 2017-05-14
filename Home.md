@@ -1,6 +1,6 @@
 # Welcome to the Javascript-rules-for-equal-to-operator- wiki!
 
-In Javascript the equal to operator, known as "_**==**_", can be used with mixed types.  
+In Javascript the [equal to](https://www.w3schools.com/js/js_comparisons.asp) operator, known as "_**==**_", can be used with mixed types.  
 
 The intern process for comparing mixed types of values is as follows:
 
@@ -11,10 +11,12 @@ The intern process for comparing mixed types of values is as follows:
 |string         |Convert to number                                  |
 |boolean        |Convert to number                                  |
 |number         |Use number value                                   |
-|Non-Date object|Try _**toString**_ and then _**valueOf**_          |
+|Non-Date object|Try [_**toString**_](https://www.w3schools.com/jsref/jsref_tostring_number.asp) and then [_**valueOf**_](https://www.w3schools.com/jsref/jsref_valueof_boolean.asp)          |
 |Date-object    |Try _**toString**_ and then _**valueOf**_          |
 
-For a better understanding two code examples will be shown:
+All primitive types are converted to number before they are compared to each other. It is different with objects. 
+
+For a better understanding the first two types and the last two in the table, two code examples will be shown:
 
 _**1.**_ 
 ```javascript
@@ -23,7 +25,7 @@ _**1.**_
      dateObject == "2017/12/31";//false 
 ```
 The reason why the result outputs false is that the value of the _**dateObject**_ is actually "_Sat May 13 2017 00:00:00 GMT+0200 (PST)_". 
-The argument in the _**Date**_ object triggers a time stamp from that date. 
+The argument in the _**Date**_ object triggers a time stamp from that date.
 
 _**2.**_ 
 ```javascript
@@ -35,5 +37,7 @@ The second example is always true and in this specific case a conversion is not 
 The user interaction part should looks like the content as seen below by starting "**index.html**" in a web browser. 
 
 ![ERROR: No image was found!](https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-/blob/master/wiki_images/Figure1.jpg)
+
+With the drop down list in "**Equal To**" the User can choose which type of combination should be checked.
 
 The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
