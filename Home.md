@@ -16,7 +16,7 @@ The intern process for comparing mixed types of values is as follows:
 
 All primitive types are converted to number before they are compared to each other. It is different with objects. 
 
-For a better understanding the first two types and the last two in the table, two code examples will be shown:
+To understand the first two types and the last two in the table, two code examples will be shown:
 
 _**1.**_ 
 ```javascript
