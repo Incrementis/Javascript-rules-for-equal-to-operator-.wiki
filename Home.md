@@ -14,7 +14,7 @@ The intern process for comparing mixed types of values is as follows:
 |Non-Date object|Try [_**toString**_](https://www.w3schools.com/jsref/jsref_tostring_number.asp) and then [_**valueOf**_](https://www.w3schools.com/jsref/jsref_valueof_boolean.asp)          |
 |Date-object    |Try _**toString**_ and then _**valueOf**_          |
 
-All primitive types are converted to number before they are compared to each other. It is different with objects. 
+_**string**_ and _**boolean**_ are converted to number before they are compared to each other. It is different with objects. 
 
 To understand the first two types and the last two in the table, two code examples will be shown:
 
