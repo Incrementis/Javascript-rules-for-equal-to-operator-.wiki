@@ -34,7 +34,7 @@ _**2.**_
 The second example is always true and in this specific case a conversion is not needed.
 
 ## Content
-The user interaction part should looks like the content as seen below by starting "**index.html**" in a web browser. 
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser. 
 
 ![ERROR: No image was found!](https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-/blob/master/wiki_images/Figure1.jpg)
 
