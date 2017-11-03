@@ -1,5 +1,9 @@
 # Welcome to the Javascript-rules-for-equal-to-operator- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 In Javascript the [equal to](https://www.w3schools.com/js/js_comparisons.asp) operator, known as "_**==**_", can be used with mixed types.  
 
 The intern process for comparing mixed types of values is as follows:
