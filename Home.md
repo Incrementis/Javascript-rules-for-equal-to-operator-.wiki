@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-comparison-equal-operators-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-semicolon-first-rule-/wiki)
 ***
 
 In Javascript the [equal to](https://www.w3schools.com/js/js_comparisons.asp) operator, known as "_**==**_", can be used with mixed types.  
